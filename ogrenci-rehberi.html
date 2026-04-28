@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZV6P7EF83S"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZV6P7EF83S');
+    </script>
+
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <title>Kaman UBYO Öğrenci Rehberi: Ulaşım, Yemekhane ve Akademik Kadro</title>
+    <meta name="description" content="kamanubyo2026 öğrenci ve aday rehberi. Kaman kampüsüne ulaşım güzergahları, yemekhane fiyatları, KYK yurtları ve veri bilimi odaklı akademik kadro.">
+    <meta name="keywords" content="Kaman UBYO nerede, kaman ulaşım, kamanubyo2026 akademik kadro, KYK yurtları, Kırşehir Kaman öğrenci yaşamı, veri bilimi, XGBoost">
+    <link rel="canonical" href="https://kamanubyo2026.tv.tr/ogrenci-rehberi.html" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kaman UBYO Kampüsüne ulaşım nasıl sağlanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ankara (AŞTİ) ve Kırşehir merkezden düzenli otobüs/minibüs seferleri bulunmaktadır. Kaman ilçe merkezinden kampüse yürüme mesafesinde veya ring araçlarıyla ulaşım mümkündür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Öğrenci yemekhanesi hizmetleri nasıl işliyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üniversitemizin Sağlık, Kültür ve Spor Daire Başkanlığı (SKS) destekli yemekhanesinde, öğrenciler kimlik kartlarıyla bütçe dostu, 4 çeşit sıcak yemek hizmetinden faydalanabilirler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Akademik kadro öğrencilere projelerde destek oluyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Akademik danışmanlarımız gözetiminde makine öğrenmesi, FastAPI tabanlı sistemler ve öğrenciyi elde tutma (Student Retention) gibi gerçek dünya veri bilimi projelerinde aktif olarak yer alma şansı sunulmaktadır."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'] }, colors: { brand: { 50: '#fafafa', 100: '#f5f5f5', 200: '#e5e5e5', 300: '#d4d4d4', 400: '#a3a3a3', 500: '#737373', 600: '#525252', 700: '#404040', 800: '#262626', 900: '#171717' } } } } }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-50 text-brand-800 antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-neutral-200">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group transition-all">
+                <div class="w-10 h-10 bg-black rounded-lg flex items-center justify-center text-white font-bold text-xl group-hover:bg-blue-600 transition-colors">K</div>
+                <span class="text-xl font-extrabold tracking-tighter">KAMAN <span class="text-neutral-500">UBYO 2026</span></span>
+            </a>
+            
+            <ul class="hidden md:flex items-center gap-8 font-semibold text-sm uppercase tracking-wider">
+                <li><a href="index.html" class="hover:text-blue-600 transition-colors">Anasayfa</a></li>
+                <li><a href="hakkinda.html" class="hover:text-blue-600 transition-colors">Bölümlerimiz</a></li>
+                <li><a href="ogrenci-rehberi.html" class="text-blue-600 transition-colors">Öğrenci Rehberi</a></li>
+                <li><a href="kurumsal.html" class="hover:text-blue-600 transition-colors">Kurumsal</a></li>
+                <li><a href="index.html#iletisim" class="bg-black text-white px-5 py-2.5 rounded-full hover:bg-neutral-800 transition-all shadow-lg shadow-black/10">İletişim</a></li>
+            </ul>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-neutral-600 hover:text-black focus:outline-none" aria-label="Menüyü Aç">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-neutral-100 px-4 pt-2 pb-4 space-y-2 shadow-xl absolute w-full left-0 top-20 z-40">
+            <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-900 hover:bg-neutral-50">Anasayfa</a>
+            <a href="hakkinda.html" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-900 hover:bg-neutral-50">Bölümlerimiz</a>
+            <a href="ogrenci-rehberi.html" class="block px-3 py-2 rounded-md text-base font-medium text-blue-600 bg-blue-50">Öğrenci Rehberi</a>
+            <a href="kurumsal.html" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-900 hover:bg-neutral-50">Kurumsal</a>
+            <a href="index.html#iletisim" class="block px-3 py-2 mt-4 text-center bg-black text-white rounded-full font-medium">İletişim</a>
+        </div>
+    </header>
+
+    <main class="pt-6 md:pt-10 pb-12 md:pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-6 lg:gap-10">
+        
+        <aside class="hidden lg:block w-72 shrink-0">
+            <div class="sticky top-28 bg-white p-6 rounded-xl shadow-sm border border-brand-200">
+                <h3 class="font-black text-brand-900 mb-4 uppercase tracking-widest text-xs border-b border-brand-100 pb-2">Rehber İçeriği</h3>
+                <ul class="space-y-3 text-sm font-semibold text-brand-600 toc-menu">
+                    <li><a href="#kampus-ulasim" class="block hover:text-brand-900 transition-all">1. Kampüse Ulaşım ve Konum</a></li>
+                    <li><a href="#yemekhane-yasam" class="block hover:text-brand-900 transition-all">2. Yemekhane ve Sosyal Yaşam</a></li>
+                    <li><a href="#akademik-kadro" class="block hover:text-brand-900 transition-all">3. Akademik Kadro (Öne Çıkanlar)</a></li>
+                    <li><a href="#ogrenci-sss" class="block text-blue-600 hover:text-brand-900 transition-all">4. Sıkça Sorulan Sorular</a></li>
+                </ul>
+                <div class="mt-8">
+                    <div class="adsense-placeholder w-full bg-brand-200 border-2 border-dashed border-brand-400 text-brand-600 text-center py-6 rounded flex items-center justify-center min-h-[250px] text-xs">
+                        AdSense (Sidebar)
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div class="flex-1 bg-white p-6 md:p-8 lg:p-12 rounded-xl shadow-sm border border-brand-200 w-full overflow-hidden">
+            
+            <nav aria-label="Breadcrumb" class="mb-6 md:mb-8">
+                <ol class="flex items-center flex-wrap gap-y-2 space-x-2 text-xs md:text-sm font-medium text-brand-500" itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" href="index.html" class="hover:text-brand-900 transition-colors"><span itemprop="name">Ana Sayfa</span></a>
+                        <meta itemprop="position" content="1" />
+                    </li>
+                    <li><svg class="w-3 h-3 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></li>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span itemprop="name" class="text-brand-900 font-bold" aria-current="page">Öğrenci Kampüs Rehberi</span>
+                        <meta itemprop="position" content="2" />
+                    </li>
+                </ol>
+            </nav>
+
+            <h1 class="text-3xl md:text-4xl font-black text-brand-900 mb-8 tracking-tight">Kaman UBYO Kampüs Rehberi: Yaşam, Ulaşım ve Akademik Kadro</h1>
+            
+            <p class="text-brand-700 font-medium mb-10 leading-relaxed text-sm md:text-base">
+                Kırşehir Ahi Evran Üniversitesi'ne bağlı Kaman Uygulamalı Bilimler Yüksekokulu'nu kazanan veya tercih etmeyi düşünen adaylar için hazırlanan bu kılavuzda, okulun konumu, olanakları ve eğitim kadrosu hakkında detaylı bilgilere ulaşabilirsiniz. Kapsamlı içeriğimiz <strong>kamanubyo2026</strong> hedeflerini gerçekleştirecek, özellikle Veri Bilimcisi (Data Scientist) kariyeri hedefleyen öğrenciler için özel olarak derlenmiştir.
+            </p>
+
+            <section id="kampus-ulasim" class="mb-10 md:mb-14 scroll-mt-28">
+                <h2 class="text-xl md:text-2xl font-bold text-brand-900 mb-4 border-b-2 border-brand-100 pb-2">1. Kampüse Ulaşım ve Konum Bilgileri</h2>
+                <p class="text-brand-700 leading-relaxed mb-4 font-medium">Yüksekokulumuz, Kırşehir'in Merkez dışındaki en büyük ve gelişmiş ilçesi olan Kaman'da, Hacıpınar Mahallesi'nde merkezi bir konumda yer almaktadır. Kaman, coğrafi konumu itibariyle Ankara'ya (yaklaşık 140 km) ve Kırşehir merkeze (yaklaşık 50 km) oldukça yakındır. Bu stratejik konum, öğrencilere metropollere kolay erişim imkanı tanır.</p>
+                
+                <div class="bg-brand-50 p-5 rounded-lg border border-brand-200 mb-6">
+                    <h3 class="font-bold text-brand-900 mb-2">Otobüs ve Güzergah Seçenekleri:</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-brand-700 text-sm md:text-base font-medium">
+                        <li><strong>Ankara (AŞTİ) Yönünden:</strong> Düzenli aralıklarla kalkan Kaman otobüsleri veya Kırşehir seyahat acenteleri aracılığıyla doğrudan ilçeye ulaşım sağlanmaktadır. Yolculuk yaklaşık 1 saat 45 dakika sürmektedir.</li>
+                        <li><strong>Kırşehir Merkezden:</strong> Şehirlerarası otobüs terminalinden saat başı kalkan ilçe minibüsleriyle kampüse kolayca erişim mümkündür.</li>
+                        <li><strong>Şehir İçi Ulaşım:</strong> İlçe merkezi ile kampüs arasında yürüyüş mesafesi yaklaşık 15-20 dakikadır. Ayrıca yerel dolmuş (ring) hatları aktiftir.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div class="adsense-placeholder w-full bg-brand-200 border-2 border-dashed border-brand-400 text-brand-600 font-bold text-center py-6 my-8 rounded flex items-center justify-center min-h-[100px]">
+                AdSense Reklam Alanı - İçerik Ortası
+            </div>
+
+            <section id="yemekhane-yasam" class="mb-10 md:mb-14 scroll-mt-28">
+                <h2 class="text-xl md:text-2xl font-bold text-brand-900 mb-4 border-b-2 border-brand-100 pb-2">2. Yemekhane, Kafeterya ve Öğrenci Yaşamı</h2>
+                <p class="text-brand-700 leading-relaxed mb-4 font-medium">Öğrencilerimizin sağlıklı ve bütçe dostu beslenmesini sağlamak amacıyla yerleşkemizde tam donanımlı bir üniversite yemekhanesi ve sosyal alanlar bulunmaktadır. Ayrıca, kampüs genelinde uluslararası eğitim ağı olan <strong>Eduroam Wi-Fi</strong> hizmeti kesintisiz olarak sağlanmaktadır.</p>
+                
+                <div class="grid md:grid-cols-2 gap-4 mb-6">
+                    <img src="resimler/kamanubyo2026-yemekhane.webp" alt="Kaman UBYO Öğrenci Yemekhanesi" class="w-full h-48 md:h-64 object-cover rounded-lg shadow-sm border border-brand-100">
+                    <img src="resimler/kamanubyo2026-kantin.webp" alt="Kaman UBYO Kampüs Kafeterya ve Kantin Alanı" class="w-full h-48 md:h-64 object-cover rounded-lg shadow-sm border border-brand-100">
+                </div>
+
+                <table class="seo-table w-full mb-6 border border-brand-200 rounded-lg overflow-hidden">
+                    <thead>
+                        <tr class="bg-brand-100 text-brand-900">
+                            <th class="p-3 text-left">Hizmet Alanı</th>
+                            <th class="p-3 text-left">Çalışma Saatleri</th>
+                            <th class="p-3 text-left">Açıklama</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-brand-700 font-medium text-sm">
+                        <tr class="border-b border-brand-100 hover:bg-brand-50">
+                            <td class="p-3 font-bold text-blue-600">Öğrenci Yemekhanesi</td>
+                            <td class="p-3">11:30 - 13:30</td>
+                            <td class="p-3">Sağlık, Kültür ve Spor Daire Başkanlığı (SKS) denetiminde 4 kap sıcak yemek (Öğrenci kimlik kartı ile ödeme).</td>
+                        </tr>
+                        <tr class="border-b border-brand-100 hover:bg-brand-50">
+                            <td class="p-3 font-bold text-blue-600">Kampüs Kafeterya (Kantin)</td>
+                            <td class="p-3">08:00 - 17:00</td>
+                            <td class="p-3">Sıcak/soğuk içecekler, aperatif yiyecekler ve çalışma grupları için geniş dinlenme alanları.</td>
+                        </tr>
+                        <tr class="hover:bg-brand-50">
+                            <td class="p-3 font-bold text-blue-600">KYK Yurt İmkanları</td>
+                            <td class="p-3">7/24 Açık</td>
+                            <td class="p-3">İlçe merkezinde yer alan güvenli KYK yurtları ile barınma ihtiyacı yüksek oranda ve uygun maliyetle karşılanmaktadır.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="akademik-kadro" class="mb-10 md:mb-14 scroll-mt-28">
+                <h2 class="text-xl md:text-2xl font-bold text-brand-900 mb-4 border-b-2 border-brand-100 pb-2">3. Güçlü Akademik Kadromuz ve Eğitim Vizyonu</h2>
+                <p class="text-brand-700 leading-relaxed mb-4 font-medium">Bölümlerimiz, teorik bilgiyi pratiğe döken, sektörel gelişmeleri yakından takip eden uzman öğretim elemanlarından oluşmaktadır. Özellikle teknoloji, algoritmik düşünce ve yazılım dillerinde güncel müfredatlar uygulanmaktadır. Hedefimiz, öğrencileri veri zengini modern iş dünyasına hazır birer uzman olarak mezun etmektir.</p>
+                
+                <p class="text-brand-700 leading-relaxed mb-4 font-medium">
+                    Yüksekokul Müdürümüz <strong>İsa Bahat</strong> ve Bölüm Başkanımız <strong>Doç. Dr. Metin Işık</strong>’ın desteklediği akademik vizyon doğrultusunda, Yönetim Bilişim Sistemleri bölümümüzde teori ve dijital uygulama modern bir çizgide buluşmaktadır. <strong>Dr. Öğr. Üyesi Fatih</strong> hocamız ile web geliştirme ve veri tabanı yönetimi konularında güçlü bir teknik temel oluşturulurken, <strong>Öğr. Gör. Nihal</strong> rehberliğinde yazılım mimarileri ve altyapı süreçleri derinlemesine işlenmektedir. Bu nitelikli akademik altyapıdan beslenen YBS öğrencileri; veri madenciliği, makine öğrenmesi algoritmaları (XGBoost, LightGBM) ve <em>Öğrenciyi Elde Tutma (Student Retention)</em> gibi üniversite vizyonuna değer katan sektörel projeleri bizzat hayata geçirmektedir. Ayrıca, FastAPI ve Büyük Dil Modelleri (LLM) kullanılarak geliştirilen otomatik geri bildirim analizi sistemleri gibi ileri düzey teknolojik uygulamalar, öğrencilerimizin veri bilimi alanındaki yetkinliğini sergilemektedir.
+                </p>
+
+                <p class="text-brand-700 font-medium text-sm mt-6 border-t border-brand-100 pt-4">
+                    Kayıt süreçleri, staj başlangıçları ve sınav tarihleri hakkında bilgi edinmek için <a href="hakkinda.html#akademik-takvim" class="text-blue-600 hover:underline">Akademik Takvimimizi</a> incelemeyi unutmayın.
+                </p>
+            </section>
+
+            <section id="ogrenci-sss" class="mt-12 pt-6 border-t-2 border-brand-100 scroll-mt-28">
+                <h2 class="text-xl md:text-2xl font-bold text-brand-900 mb-6">Öğrenci Yaşamı: Sıkça Sorulan Sorular</h2>
+                <div class="space-y-4">
+                    <div class="bg-brand-50 p-4 rounded-lg border border-brand-100">
+                        <h3 class="font-bold text-brand-900">Kaman UBYO Kampüsüne ulaşım nasıl sağlanır?</h3>
+                        <div>
+                            <p class="text-sm mt-2 text-brand-700">Ankara (AŞTİ) ve Kırşehir merkezden düzenli otobüs/minibüs seferleri bulunmaktadır. Kaman ilçe merkezinden kampüse yürüme mesafesinde veya ring araçlarıyla ulaşım mümkündür.</p>
+                        </div>
+                    </div>
+                    <div class="bg-brand-50 p-4 rounded-lg border border-brand-100">
+                        <h3 class="font-bold text-brand-900">Öğrenci yemekhanesi hizmetleri nasıl işliyor?</h3>
+                        <div>
+                            <p class="text-sm mt-2 text-brand-700">Üniversitemizin Sağlık, Kültür ve Spor Daire Başkanlığı (SKS) destekli yemekhanesinde, öğrenciler kimlik kartlarıyla bütçe dostu, 4 çeşit sıcak yemek hizmetinden faydalanabilirler.</p>
+                        </div>
+                    </div>
+                    <div class="bg-brand-50 p-4 rounded-lg border border-brand-100">
+                        <h3 class="font-bold text-brand-900">Akademik kadro öğrencilere projelerde destek oluyor mu?</h3>
+                        <div>
+                            <p class="text-sm mt-2 text-brand-700">Evet. Akademik danışmanlarımız gözetiminde makine öğrenmesi, FastAPI tabanlı sistemler ve öğrenciyi elde tutma (Student Retention) gibi gerçek dünya veri bilimi projelerinde aktif olarak yer alma şansı sunulmaktadır.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer id="iletisim" class="bg-black text-white pt-12 pb-8">
+       <div class="text-center text-neutral-500 text-xs md:text-sm">
+           &copy; <span id="year">2026</span> Kaman Uygulamalı Bilimler Yüksekokulu. Tüm hakları saklıdır. SEO Stratejisi ile optimize edilmiştir.
+       </div>
+    </footer>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5560146506586396" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

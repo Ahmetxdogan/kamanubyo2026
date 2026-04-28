@@ -1,0 +1,103 @@
+/* style.css - SEO & UI Optimized */
+:root {
+    --brand-blue: #2563eb;
+    --bg-gray: #fafafa;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* AdSense Placeholder - Reklam Birimleri İçin */
+.adsense-placeholder {
+    background: #f1f5f9;
+    border: 2px dashed #cbd5e1;
+    color: #64748b;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin: 1.5rem 0;
+    display: none !important; /* Tailwind'i ezip kesin olarak gizler */
+    align-items: center;
+    justify-content: center;
+}
+
+/* SEO Table Styles */
+.seo-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.seo-table th {
+    background: #f8fafc;
+    text-align: left;
+    padding: 1rem;
+    font-weight: 800;
+    font-size: 0.9rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.seo-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+    color: #334155;
+}
+
+.seo-table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+main > section {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Breadcrumb Styling */
+[aria-label="Breadcrumb"] a {
+    transition: all 0.2s;
+}
+
+/* Mobil tablolardaki yatay kaydırma için ince ve şık scrollbar */
+.overflow-x-auto::-webkit-scrollbar {
+    height: 6px;
+}
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 4px;
+}
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+/* Mobil Görsel Optimizasyonu ve Table Fix */
+@media (max-width: 768px) {
+    .seo-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    figure img {
+        max-height: 250px; 
+        object-fit: cover;
+    }
+    
+    .px-6 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
